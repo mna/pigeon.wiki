@@ -18,7 +18,7 @@ This wiki page contains some links to valuable resources in the field of Parser 
 
 ### C#
 
-* [Pegasus](https://github.com/otac0n/Pegasus/wiki/Significant-Whitespace-Parsing), [Significant Whitespace Parsing](https://github.com/otac0n/Pegasus/wiki/Significant-Whitespace-Parsing), [Syntax Extensions](https://github.com/otac0n/Pegasus/wiki/Syntax-Guide)
+* [Pegasus](https://github.com/otac0n/Pegasus), [Significant Whitespace Parsing](https://github.com/otac0n/Pegasus/wiki/Significant-Whitespace-Parsing), [Syntax Extensions](https://github.com/otac0n/Pegasus/wiki/Syntax-Guide)
 
 ### D
 
