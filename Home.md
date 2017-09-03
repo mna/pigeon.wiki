@@ -2,6 +2,10 @@
 
 This wiki page contains some links to valuable resources in the field of Parser Expression Grammar (PEG), which have been useful in the process of extending pigeon.
 
+## Pigeon related links
+
+* [Pigeon Syntax Highlighting for Vim](https://github.com/jasontbradshaw/pigeon.vim)
+
 ## Links, Research and Papers about Parser Expression Grammar (PEG)
 
 * [The Packrat Parsing and Parsing Expression Grammars Page](http://bford.info/packrat/), _by Bryan Ford_
