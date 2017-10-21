@@ -18,6 +18,13 @@ This wiki page contains some links to valuable resources in the field of Parser 
 * [Error Handling in PEG Parsers](http://scg.unibe.ch/archive/masters/Ruef16a.pdf)
 * [Improving the Quality of Error Messages in PEG-based Parsers](https://undecidabot.github.io/lpeglabel-gsoc-2016/)
 
+## Users of Pigeon
+
+The following links may help to find some other user provided PEG grammars for pigeon on github.com:
+
+* [go:generate with pigeon and peg](https://github.com/search?utf8=%E2%9C%93&q=generate+pigeon+peg+extension%3Ago&type=Code)
+* [Makefile with pigeon and peg](https://github.com/search?utf8=%E2%9C%93&q=filename%3AMakefile+pigeon+peg&type=Code)
+
 ## PEG Implementations
 
 ### C#
