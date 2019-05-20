@@ -24,6 +24,7 @@ The following links may help to find some other user provided PEG grammars for p
 
 * [go:generate with pigeon and peg](https://github.com/search?utf8=%E2%9C%93&q=generate+pigeon+peg+extension%3Ago&type=Code)
 * [Makefile with pigeon and peg](https://github.com/search?utf8=%E2%9C%93&q=filename%3AMakefile+pigeon+peg&type=Code)
+* [OpenPolicyAgent](https://github.com/open-policy-agent/opa/blob/master/docs/devel/DEVELOPMENT.md)
 
 ## PEG Implementations
 
