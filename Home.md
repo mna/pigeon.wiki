@@ -5,6 +5,7 @@ This wiki page contains some links to valuable resources in the field of Parser 
 ## Pigeon related links
 
 * [Pigeon Syntax Highlighting for Vim](https://github.com/jasontbradshaw/pigeon.vim)
+* [GopherCon 2019 Lightning Talk: Tim Raymond - Parsing Expression Grammar](https://www.youtube.com/watch?v=rwzhu5YegpE)
 
 ## Links, Research and Papers about Parser Expression Grammar (PEG)
 
