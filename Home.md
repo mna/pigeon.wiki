@@ -23,8 +23,8 @@ This wiki page contains some links to valuable resources in the field of Parser 
 
 The following links may help to find some other user provided PEG grammars for pigeon on github.com:
 
-* [go:generate with pigeon and peg](https://github.com/search?utf8=%E2%9C%93&q=generate+pigeon+peg+extension%3Ago&type=Code)
-* [Makefile with pigeon and peg](https://github.com/search?utf8=%E2%9C%93&q=filename%3AMakefile+pigeon+peg&type=Code)
+* [go:generate with pigeon and peg](https://github.com/search?utf8=%E2%9C%93&q=generate+pigeon+peg+path%3A*.go&type=code)
+* [Makefile with pigeon and peg](https://github.com/search?utf8=%E2%9C%93&q=path%3A**%2FMakefile+pigeon+peg&type=code)
 
 ## PEG Implementations
 
